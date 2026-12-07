@@ -1,0 +1,31 @@
+{
+  "kind": "review",
+  "id": "caseoh-hook-camera-motion-01",
+  "episode": "channel-introduction",
+  "version": "Approved two-second hook camera comparison",
+  "priorReview": "caseoh-brick-proventube-workflow-01",
+  "experiment": "caseoh-hook-camera-handoff-01-outcome",
+  "notes": [
+    {
+      "origin": "user",
+      "time": "Frames 0–59",
+      "screen": "Chat review",
+      "feedback": "Render a locked-camera version and a subtle push after the eye movement with identical acting, captions and audio. Use matching muted renders if verified audio is unavailable.",
+      "action": "Show both videos and pause for review. Final intro runtime and delivery format are open."
+    },
+    {
+      "origin": "editor",
+      "time": "Frames 0, 10, 23, 30, 43 and 59",
+      "screen": "216 × 384 frame samples from both exports",
+      "feedback": "The common eye movement precedes the head and palm accents. The review pose places the starting wrist slightly inward to clear the monitor. At full push the face, cupped hand and monitor edge are in view. Both captions retain their screen position and wording throughout.",
+      "action": "Compare the attention handoff at normal speed before choosing a camera."
+    },
+    {
+      "origin": "editor",
+      "time": "00:00–00:02",
+      "screen": "Chrome playback at 360 × 640 and at 608 × 1080 within a 1920 × 1080 viewport",
+      "feedback": "Both videos played to 2.00 seconds at 1× with native controls enabled, 60 frames presented and zero dropped frames. The device-specific attention, controls and caption checks remain pending on a physical phone and TV. The project has caption anchors for the source but no verified CaseOh audio excerpt.",
+      "action": "Review the two muted clips before committing to either camera or animating the rest."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "review",
+  "id": "caseoh-hook-camera-selection-01",
+  "episode": "channel-introduction",
+  "version": "Two-second CaseOh hook camera comparison",
+  "priorReview": "caseoh-hook-camera-motion-01",
+  "experiment": "caseoh-hook-camera-handoff-01-outcome",
+  "notes": [
+    {
+      "origin": "user",
+      "time": "Opening frames 0–59",
+      "screen": "Chat review, viewing device unspecified",
+      "feedback": "B for sure",
+      "action": "Use B's 7% push after the eye lead for this CaseOh hook."
+    }
+  ]
+}

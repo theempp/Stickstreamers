@@ -1,0 +1,14 @@
+{
+  "kind": "experiment",
+  "id": "caseoh-hook-camera-handoff-01-outcome",
+  "episode": "channel-introduction",
+  "proposal": "caseoh-hook-camera-handoff-01",
+  "review": "caseoh-hook-camera-motion-01",
+  "baseline": "A uses the original hook framing and a locked camera for frames 0–59.",
+  "change": "B eases into a 7% push toward the palm and the monitor edge over frames 13–43 after the shared eye lead over frames 5–10. Both variants use the same head follow, palm accent, room lighting, captions and muted audio.",
+  "outputs": {
+    "A": "out/behind-the-stream/caseoh-hook-camera-handoff-01/A.mp4",
+    "B": "out/behind-the-stream/caseoh-hook-camera-handoff-01/B.mp4"
+  },
+  "result": "Both 1080 × 1920 H.264 renders decoded at 60 frames, 30 fps and 2.000 seconds with no audio stream. The saved stills and contact sheet retained their hashes. Fresh renders of all three stills matched the originals pixel-for-pixel. Playback and frame inspection are recorded in the linked review. Camera selection and physical device checks are pending."
+}

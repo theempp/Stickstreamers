@@ -1,0 +1,43 @@
+# Stickstreamers image prompts
+
+Artwork generated with the built-in ImageGen tool.
+
+## B1 one-more-player
+
+Original final polished ultra-wide landscape 3:1 illustration for a YouTube banner. Full bleed. Cozy couch co-op night: four pals squeeze together on a teal sofa, one sliding a spare controller toward the viewer. Toasted apricot, warm cream, dark petrol teal. Hand-inked midcentury cartoon with strong shapes. Only text "STICKSTREAMERS", bold friendly custom lettered wordmark centered immediately above the heads. Keep title and ALL FOUR faces clustered in central 55% width, y 36-62%, with quiet rich set dressing above/below and to the sides. Exactly four recognizable fan-art stick caricatures: Lacy (round light face, shaggy wavy brown hair, black tee), Stable Ronaldo (tall lean white streamer, dark wavy hair and prominent eyebrows, headset, navy hoodie, NOT a soccer player), IShowSpeed (Black, upright short freeform twists, red athletic shirt, explosive open-mouth grin), Kai Cenat (Black, longer hanging locs, dark knit cap, joyful smile). Extremely simple round heads, small dot eyes and brows, tiny torsos, thin single-line stick arms and legs. Charming expressive ink marks. Make their gestures interact. The cast is the focal point. No other text, labels, brands or thumb overlays.
+
+## P1 player-two
+
+Finished original square channel avatar for Stickstreamers. Friendly round-headed stick mascot offering a spare chunky game controller toward the viewer, inviting grin. Teal and apricot. Single exceptionally bold ink cartoon icon. Round head, simple stick limbs, expressive eyebrows. A tiny two-stroke zigzag cowlick is the brand signature. Centered in central 72%, gorgeous at small circle crop, simple solid contrasting background. No text, logos, border, or mockup.
+
+## B2 photo-booth
+
+Original final polished ultra-wide landscape 3:1 illustration for a YouTube banner. Full bleed. Photo booth flash: four friends cram into ONE silly group portrait; one throws bunny ears behind another, one cracks up. Tomato red, soft butter yellow and blue-black, screenprinted ink, off-register halftone. Strong editorial composition. Only text "STICKSTREAMERS", bold friendly custom lettered wordmark centered immediately above the heads. Keep title and ALL FOUR faces clustered in central 55% width, y 36-62%, with quiet rich set dressing above/below and to the sides. Exactly four recognizable fan-art stick caricatures: Lacy (round light face, shaggy wavy brown hair, black tee), Stable Ronaldo (tall lean white streamer, dark wavy hair and prominent eyebrows, headset, navy hoodie, NOT a soccer player), IShowSpeed (Black, upright short freeform twists, red athletic shirt, explosive open-mouth grin), Kai Cenat (Black, longer hanging locs, dark knit cap, joyful smile). Extremely simple round heads, small dot eyes and brows, tiny torsos, thin single-line stick arms and legs. Charming expressive ink marks. Make their gestures interact. The cast is the focal point. No other text, labels, brands or thumb overlays.
+
+## P2 photo-bomber
+
+Finished original square channel avatar for Stickstreamers. Close-up of an original round stick mascot squishing its cheek against a red photo booth curtain with two playful bunny-ear fingers visible. Pale buttery yellow and tomato red. Single exceptionally bold ink cartoon icon. Round head, simple stick limbs, expressive eyebrows. A tiny two-stroke zigzag cowlick is the brand signature. Centered in central 72%, gorgeous at small circle crop, simple solid contrasting background. No text, logos, border, or mockup.
+
+## B3 pizza-break
+
+Original final polished ultra-wide landscape 3:1 illustration for a YouTube banner. Full bleed. Late-night pizzeria booth: four friends reach for the same comically long cheese pull. Warm red checkered accents and mint green, lively illustrated pizza-box printing. Only text "STICKSTREAMERS", bold friendly custom lettered wordmark centered immediately above the heads. Keep title and ALL FOUR faces clustered in central 55% width, y 36-62%, with quiet rich set dressing above/below and to the sides. Exactly four recognizable fan-art stick caricatures: Lacy (round light face, shaggy wavy brown hair, black tee), Stable Ronaldo (tall lean white streamer, dark wavy hair and prominent eyebrows, headset, navy hoodie, NOT a soccer player), IShowSpeed (Black, upright short freeform twists, red athletic shirt, explosive open-mouth grin), Kai Cenat (Black, longer hanging locs, dark knit cap, joyful smile). Extremely simple round heads, small dot eyes and brows, tiny torsos, thin single-line stick arms and legs. Charming expressive ink marks. Make their gestures interact. The cast is the focal point. No other text, labels, brands or thumb overlays.
+
+## P3 pizza-pal
+
+Finished original square channel avatar for Stickstreamers. One grinning round-headed stick figure lifting an extra cheesy triangular pizza slice in salute, mint and tomato red. Single exceptionally bold ink cartoon icon. Round head, simple stick limbs, expressive eyebrows. A tiny two-stroke zigzag cowlick is the brand signature. Centered in central 72%, gorgeous at small circle crop, simple solid contrasting background. No text, logos, border, or mockup.
+
+## B4 pickup-game
+
+Original final polished ultra-wide landscape 3:1 illustration for a YouTube banner. Full bleed. Neighborhood pickup game at sunset: an orange basketball balanced on one fingertip, three friends react in a chain, warm pink sky, deep grape outlines and marigold. Vintage sports pennant illustration, tapered action lines. Only text "STICKSTREAMERS", bold friendly custom lettered wordmark centered immediately above the heads. Keep title and ALL FOUR faces clustered in central 55% width, y 36-62%, with quiet rich set dressing above/below and to the sides. Exactly four recognizable fan-art stick caricatures: Lacy (round light face, shaggy wavy brown hair, black tee), Stable Ronaldo (tall lean white streamer, dark wavy hair and prominent eyebrows, headset, navy hoodie, NOT a soccer player), IShowSpeed (Black, upright short freeform twists, red athletic shirt, explosive open-mouth grin), Kai Cenat (Black, longer hanging locs, dark knit cap, joyful smile). Extremely simple round heads, small dot eyes and brows, tiny torsos, thin single-line stick arms and legs. Charming expressive ink marks. Make their gestures interact. The cast is the focal point. No other text, labels, brands or thumb overlays.
+
+## P4 backboard-bounce
+
+Finished original square channel avatar for Stickstreamers. Original smiling basketball mascot with tiny ink stick arms and a crooked yellow sweatband, plum background, nostalgic pennant graphics. Single exceptionally bold ink cartoon icon. Round head, simple stick limbs, expressive eyebrows. A tiny two-stroke zigzag cowlick is the brand signature. Centered in central 72%, gorgeous at small circle crop, simple solid contrasting background. No text, logos, border, or mockup.
+
+## B5 the-watch-party
+
+Original final polished ultra-wide landscape 3:1 illustration for a YouTube banner. Full bleed. Cozy midnight watch party: four friends illuminated by offscreen television, one popcorn kernel flying in the air as they all react differently. Indigo with lilac, amber and mint. Luminous 2D cel illustration. Only text "STICKSTREAMERS", bold friendly custom lettered wordmark centered immediately above the heads. Keep title and ALL FOUR faces clustered in central 55% width, y 36-62%, with quiet rich set dressing above/below and to the sides. Exactly four recognizable fan-art stick caricatures: Lacy (round light face, shaggy wavy brown hair, black tee), Stable Ronaldo (tall lean white streamer, dark wavy hair and prominent eyebrows, headset, navy hoodie, NOT a soccer player), IShowSpeed (Black, upright short freeform twists, red athletic shirt, explosive open-mouth grin), Kai Cenat (Black, longer hanging locs, dark knit cap, joyful smile). Extremely simple round heads, small dot eyes and brows, tiny torsos, thin single-line stick arms and legs. Charming expressive ink marks. Make their gestures interact. The cast is the focal point. No other text, labels, brands or thumb overlays.
+
+## P5 popcorn-peek
+
+Finished original square channel avatar for Stickstreamers. Wide-eyed stick mascot's head peeking over a striped popcorn bucket, two kernels midair. Midnight indigo, lilac and amber. Single exceptionally bold ink cartoon icon. Round head, simple stick limbs, expressive eyebrows. A tiny two-stroke zigzag cowlick is the brand signature. Centered in central 72%, gorgeous at small circle crop, simple solid contrasting background. No text, logos, border, or mockup.

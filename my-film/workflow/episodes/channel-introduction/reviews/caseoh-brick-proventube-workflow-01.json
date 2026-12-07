@@ -1,0 +1,64 @@
+{
+  "kind": "review",
+  "id": "caseoh-brick-proventube-workflow-01",
+  "episode": "channel-introduction",
+  "version": "First visual review, reference comparison, December 7, 2026",
+  "priorReview": "caseoh-brick-first-frames-01",
+  "artwork": "out/behind-the-stream/intro-frame-review-v01/side-by-side.png",
+  "reference": {
+    "title": "I Made Viral 3D Animated Stickman Videos Using Only Claude Code (FREE PLUGIN)",
+    "uploader": "ProvenTube",
+    "url": "https://www.youtube.com/watch?v=KrD2pcBrzII",
+    "inspected": "Normal Chrome watch player, selected playback and paused frames, YouTube transcript, chapter list and expanded description.",
+    "limitations": "No independent listening. Captions support speech sequence; they do not establish phoneme sync, effects, voice settings or mix quality. The edited recording shows inputs and sample outputs. The linked package, full generation logs, render settings and cost claims were not independently audited.",
+    "sequence": [
+      "00:00–01:51: opening reference montage and description of outlined 2D figures against 3D environments, with Rick's Clips identified as the creator's visual reference.",
+      "01:52–03:54: Claude Code web session, Auto environment visible at 02:24, ZIP picker at 03:23, extraction/setup prompt and Sonnet 5.5 Medium session at 03:46.",
+      "04:01–04:35: narration credits Remotion for timing, captions and MP4 render, Three.js for environments, camera and light, PocketSphinx for word timing and FFmpeg for audio and muxing. An isometric set diagram appears at 04:17.",
+      "04:41–06:36: separate free Claude chat shown for master-prompt research and script. At 06:20 the Code session shows a script and MP3 attachment. The narration recommends ElevenLabs and describes asset-library setup.",
+      "06:44–07:15: Sonnet Medium white-bear sample. At 06:51 the clock, digital timer and desk establish the experiment. At 07:05 a brightly framed bell and repeated dark shapes communicate repeated intrusion.",
+      "07:23–08:10: different script and voiceover for Sonnet High. The Pemba sample at 07:47 and 07:57 contrasts warm steam and a bright cold freezer and groups the cups for the outcome.",
+      "08:18–09:02: Opus Medium returns to the first script and voiceover. At 08:31 a tabletop close shot shows recorder, bell, clock and animated thought symbols. At 08:49 the researcher gestures to a red rule sign in a cooler room.",
+      "09:09–09:49: Opus High returns to the second script and voiceover. At 09:25–09:34 the hot pot and thermometer give way to a freezer-interior view, an explicit time cue and the result. The creator favors Opus High. The two effort levels use different stories.",
+      "09:50–11:09: Q&A gives creator estimates and describes cloud usage. It supplies no controlled cost or runtime comparison."
+    ]
+  },
+  "benchmark": "Goofy Gus, Jynxzi Streamed to Only 1 Viewer… Then This Happened. Chrome playback rechecked the opening handoff and Dad two-shot. Exact sub-second anchors and chat icon detail come from the existing Goofy Gus playback study.",
+  "notes": [
+    {
+      "origin": "user",
+      "time": "Review scope",
+      "screen": "Chat review",
+      "feedback": "“Keep the current frames intact and leave test generation, production changes, final intro runtime and delivery format open until I approve the plan.”",
+      "action": "Present the reference study and proposed experiment in chat. Hold all animation and production work for approval."
+    },
+    {
+      "origin": "editor",
+      "time": "Still 0 • hook • CaseOh source 13:34",
+      "screen": "Desktop contact sheet",
+      "feedback": "CaseOh's wide eyes and cupped hand lead the picture. The left monitor is mostly edge and spill. At 01.067–01.833 Goofy Gus enlarges the decision object. ProvenTube at 09:25 gives the hot pot and thermometer strong foreground scale.",
+      "action": "Test one restrained camera move after a shared gaze and palm beat. Preserve the question, the visible hand and the brick reveal for later."
+    },
+    {
+      "origin": "editor",
+      "time": "Still 1 • turning point • replay from 13:34 to 13:31",
+      "screen": "Desktop contact sheet",
+      "feedback": "The two coworkers are distinct and the observer's fingertips reach the wheel. Faces, logo, replay card and caption are all immediately present in the still. Goofy Gus isolates the mug-avatar message around 25.44. ProvenTube at 08:49 makes the rule sign the target of a gesture.",
+      "action": "For later production, stage the instigator's question, the observer's look and wheel contact, then give the existing REPLAY cue and message a readable hold. Keep the speech caption separate from the desk evidence."
+    },
+    {
+      "origin": "editor",
+      "time": "Still 2 • payoff • CaseOh source 13:48–13:53",
+      "screen": "Desktop contact sheet",
+      "feedback": "The gray brick and settled face share a clean wide, with the brick already visible. Goofy Gus around 44.52 pays off the chat clue through Dad's recurring mug and a change of posture. ProvenTube around 09:31–09:34 makes the container and time shift the visual answer.",
+      "action": "For later production, allow the selected result to read, then hold on CaseOh's small sign-off reaction. Keep the lookup and spoken verdict traceable to the source."
+    },
+    {
+      "origin": "editor",
+      "time": "Proposed review window • opening frames 0–59",
+      "screen": "Handheld phone with controls and couch-distance TV, pending",
+      "feedback": "The biggest open visual question is whether the camera can transfer attention from CaseOh's face to the hand and monitor area. The contact sheet verifies composition at one instant.",
+      "action": "Record the proposed A/B under caseoh-hook-camera-handoff-01. Preserve the original designs and editable Remotion rig. Continue only after approval."
+    }
+  ]
+}

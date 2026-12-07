@@ -1,0 +1,234 @@
+{
+  "fps": 30,
+  "duration": 66,
+  "shots": [
+    {
+      "start": 0,
+      "end": 3.2,
+      "shot": "wide",
+      "from": 0.02,
+      "to": 0.57,
+      "text": "Lacy at half court"
+    },
+    {
+      "start": 3.2,
+      "end": 6,
+      "shot": "title"
+    },
+    {
+      "start": 6,
+      "end": 9.1,
+      "shot": "wide",
+      "from": 0.45,
+      "to": 0.99,
+      "text": "One shot from half court"
+    },
+    {
+      "start": 9.1,
+      "end": 12.9,
+      "shot": "grip",
+      "from": 0.32,
+      "to": 0.98
+    },
+    {
+      "start": 12.9,
+      "end": 16.2,
+      "shot": "release",
+      "text": "Watch his hands",
+      "label": "SLOW MOTION"
+    },
+    {
+      "start": 16.2,
+      "end": 19.15,
+      "shot": "flight",
+      "from": 0,
+      "to": 0.73,
+      "label": "SLOW MOTION"
+    },
+    {
+      "start": 19.15,
+      "end": 22.5,
+      "shot": "watch",
+      "text": "His eyes stay on the hoop",
+      "label": "SLOW MOTION"
+    },
+    {
+      "start": 22.5,
+      "end": 25.45,
+      "shot": "rim",
+      "from": 0,
+      "to": 0.34,
+      "label": "SLOW MOTION"
+    },
+    {
+      "start": 25.45,
+      "end": 28.5,
+      "shot": "rim",
+      "from": 0.34,
+      "to": 1,
+      "text": "It drops",
+      "textFrom": 26.25,
+      "label": "SLOW MOTION"
+    },
+    {
+      "start": 28.5,
+      "end": 31.9,
+      "shot": "turn",
+      "text": "Both arms go up",
+      "textFrom": 29.4
+    },
+    {
+      "start": 31.9,
+      "end": 36,
+      "shot": "payoff",
+      "pull": true
+    },
+    {
+      "start": 36,
+      "end": 39.3,
+      "shot": "chalk",
+      "text": "Watch the release again"
+    },
+    {
+      "start": 39.3,
+      "end": 40.23,
+      "shot": "release",
+      "label": "REPLAY"
+    },
+    {
+      "start": 40.23,
+      "end": 41.3,
+      "shot": "rim",
+      "from": 0.12,
+      "to": 1,
+      "label": "REPLAY"
+    },
+    {
+      "start": 41.3,
+      "end": 43.7,
+      "shot": "turn",
+      "label": "REPLAY"
+    },
+    {
+      "start": 43.7,
+      "end": 47.15,
+      "shot": "compare",
+      "label": "REPLAY"
+    },
+    {
+      "start": 47.15,
+      "end": 51,
+      "shot": "payoff",
+      "from": 0.07,
+      "to": 0.64,
+      "pull": true
+    },
+    {
+      "start": 51,
+      "end": 55.5,
+      "shot": "grin",
+      "text": "Then the grin"
+    },
+    {
+      "start": 55.5,
+      "end": 61,
+      "shot": "payoff",
+      "pull": true
+    },
+    {
+      "start": 61,
+      "end": 66,
+      "shot": "credit"
+    }
+  ],
+  "soundCaptions": [
+    {
+      "startMs": 180,
+      "endMs": 3160,
+      "timestampMs": null,
+      "confidence": null,
+      "text": "[Arena murmur]"
+    },
+    {
+      "startMs": 6950,
+      "endMs": 8890,
+      "timestampMs": null,
+      "confidence": null,
+      "text": "[Ball bounces]"
+    },
+    {
+      "startMs": 12350,
+      "endMs": 13750,
+      "timestampMs": null,
+      "confidence": null,
+      "text": "[Sneakers squeak]"
+    },
+    {
+      "startMs": 26080,
+      "endMs": 27350,
+      "timestampMs": null,
+      "confidence": null,
+      "text": "[Net snaps]"
+    },
+    {
+      "startMs": 27350,
+      "endMs": 35150,
+      "timestampMs": null,
+      "confidence": null,
+      "text": "[Arena cheers swell]"
+    },
+    {
+      "startMs": 36200,
+      "endMs": 38800,
+      "timestampMs": null,
+      "confidence": null,
+      "text": "[Chalk scratches]"
+    },
+    {
+      "startMs": 40660,
+      "endMs": 41950,
+      "timestampMs": null,
+      "confidence": null,
+      "text": "[Net snaps again]"
+    },
+    {
+      "startMs": 47600,
+      "endMs": 51200,
+      "timestampMs": null,
+      "confidence": null,
+      "text": "[Arena cheers]"
+    }
+  ],
+  "voice": [
+    {
+      "start": 0,
+      "end": 5.5,
+      "text": "Half court is a long way to watch something you can’t take back."
+    },
+    {
+      "start": 6,
+      "end": 15.7,
+      "text": "That’s Lacy in the charcoal jacket. In Adapt’s clip, the camera is behind him when he lets it go. Look at his hands. They’re still up after the ball is gone."
+    },
+    {
+      "start": 16,
+      "end": 24,
+      "text": "Then the camera leaves him and finds the hoop. For a moment, all you get is the ball coming down."
+    },
+    {
+      "start": 27,
+      "end": 34.6,
+      "text": "It drops. The clip flashes green, and when we see Lacy again, both arms are already up."
+    },
+    {
+      "start": 38,
+      "end": 46.9,
+      "text": "Run that back. Watch the wrist on the release, then watch the net. The two shots tell you exactly what happened."
+    },
+    {
+      "start": 51,
+      "end": 59.8,
+      "text": "My favorite part is the grin. We spent the whole flight watching the ball. Now you get to watch him."
+    }
+  ]
+}

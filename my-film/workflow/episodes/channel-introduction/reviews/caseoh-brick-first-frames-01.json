@@ -1,0 +1,71 @@
+{
+  "kind": "review",
+  "id": "caseoh-brick-first-frames-01",
+  "episode": "channel-introduction",
+  "version": "First visual review • three independent portrait stills • December 7, 2026",
+  "composition": "Stickstreamers-Intro-FrameReview",
+  "artwork": "out/behind-the-stream/intro-frame-review-v01/",
+  "source": {
+    "title": "Reacting To Discord Memes pt. 5",
+    "uploader": "CaseOh",
+    "url": "https://www.youtube.com/watch?v=nxVnGFIdZdc&t=811s",
+    "inspected": "Normal YouTube watch player, paused picture, English auto-captions and the player’s exported transcript on December 7. Times below are caption anchors, not audio edit points.",
+    "sequence": [
+      {
+        "vod": "13:31",
+        "speaker": "CaseOh reading the message",
+        "caption": "Bros built like a one by one Lego piece",
+        "picture": "The Discord video shows an earlier blue-hooded CaseOh. His current dark-clad reaction facecam sits at lower left. The text on the desk replay is a typeset reconstruction of his read. The original sender, spelling, and punctuation are unverified."
+      },
+      {
+        "vod": "13:34",
+        "speaker": "CaseOh",
+        "caption": "what even is a one by one Lego piece",
+        "picture": "The outer facecam changes expression as the player returns to the surrounding Discord feed. The opening drawing isolates the foreground speaker. Its palm-up gesture and room are illustrative."
+      },
+      {
+        "vod": "13:48–13:53",
+        "speaker": "CaseOh, from 13:49",
+        "caption": "yep you're banned have a good night",
+        "picture": "Image search results give way to a large gray single-stud brick beside the result grid, with the dark-clad reaction facecam still visible. The closing frame puts the search on a redrawn monitor. The upload supports the spoken verdict; an executed moderation action was not observed."
+      }
+    ],
+    "limitations": "No direct listening pass in this review. Syllable sync, audio in/out, delivery by ear, mix and recording reuse status remain open."
+  },
+  "notes": [
+    {
+      "origin": "user",
+      "time": "Review scope",
+      "feedback": "“Render and show all three in this chat, then pause at the frame review before animating the full cut.”",
+      "action": "Present the hook, turning point and payoff together at 1080 × 1920 each. Hold for the user's visual review. Final runtime, delivery format and narrator casting remain open."
+    },
+    {
+      "origin": "editor",
+      "time": "Still 0 • hook",
+      "screen": "360 × 640 phone with control zones and pillarboxed 1920 × 1080 TV simulation",
+      "feedback": "The first render's foreground monitor hid the questioning hand. The tightly framed face and shaded headset already held at both sizes.",
+      "action": "Moved the wrist inward, drew a cupped palm, banked the close shot and rechecked the silhouette. The foreground monitor, face and lit rear window read in separate planes. Keep the question over CaseOh's own voice in the eventual cut."
+    },
+    {
+      "origin": "editor",
+      "time": "Still 1 • turn",
+      "screen": "Same phone and TV simulations",
+      "feedback": "The first desk composite hid the observer's operating hand and exposed legs through the desk. The curious host held a palm toward her, but the replay needed a visible operator.",
+      "action": "Put both bodies behind the desk and composite her near sleeve and fingertips over the jog wheel. His proposed preceding line is “Wait. Who’s the brick supposed to be?” She looks down at the evidence and says “One second back.” REPLAY with reverse chevrons and the 13:31 source anchor cues the jump from 13:34. The cue is her catchphrase. The message remains readable on both simulated screens."
+    },
+    {
+      "origin": "editor",
+      "time": "Still 2 • payoff",
+      "screen": "Same phone and TV simulations",
+      "feedback": "The wider shot keeps the monitor's selected gray 1×1 and CaseOh's face in view together. The reduced grin, settled shoulders and smaller mouth allow his sign-off to land.",
+      "action": "Keep the real lookup as the visual answer and CaseOh's ban and polite sign-off as the final dialogue. The desk objects remain below the line of sight between the monitor and the performer."
+    },
+    {
+      "origin": "editor",
+      "time": "Across the three stills",
+      "screen": "360 × 640 control-zone mockup; 608 × 1080 portrait in 1920 × 1080, also inspected at half-scale",
+      "feedback": "Face, raised palm, jog-wheel contact, replay message, brick and speech captions could be distinguished at the simulated sizes. The window and hanging lamp separate the workstations from their rear walls. The search field and source clock are smaller secondary text. Caption endings clear the phone’s right rail and lower overlay.",
+      "action": "Physical phone and couch-distance TV checks, motion and sound are pending. Hold for user feedback. The one-viewer Jynxzi study supplied the face-to-object handoff and evidence callback. Original props, costumes and room staging are editable in the Remotion review composition."
+    }
+  ]
+}

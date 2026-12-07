@@ -1,0 +1,16 @@
+{
+  "kind": "experiment",
+  "id": "caseoh-hook-camera-handoff-01",
+  "episode": "channel-introduction",
+  "status": "proposed, pending approval",
+  "review": "caseoh-brick-proventube-workflow-01",
+  "baseline": "Still 0 of Stickstreamers-Intro-FrameReview. Proposed motion control A begins from the current CaseOh hook composition with a locked camera.",
+  "change": "After approval only, compare a 60-frame portrait window at the existing 30 fps review cadence. Give both versions the same eye lead, small head follow, cupped-palm accent and hold. Keep A locked. In B, nudge the camera toward the palm and monitor edge after the eyes move, with a subtle 6–8% push as a starting proposal. Retain the face and whole hand in the crop and leave the monitor content for the later reveal.",
+  "fixed": "CaseOh performance timing, original drawing and rig, room and practical lights, caption wording, placement and timing, same review window, and identical audio. Use the verified source excerpt in both when available, or run both muted for the visual comparison.",
+  "checks": [
+    "Phone at handheld size with player controls and normal-speed first pass. Does attention move from face to hand and monitor without a replay? Do controls clear the hand and speech caption?",
+    "TV with the same portrait picture at couch distance and normal speed. Do the face, open palm and monitor edge read in that order without losing question or caption?",
+    "Replay muted on both. Where source audio is available, compare dialogue intelligibility and cue timing with device speakers. Prefer B only if both screens gain clarity."
+  ],
+  "result": "Pending approval, animation, normal-speed A/B viewing and physical phone/TV checks. No test output exists."
+}

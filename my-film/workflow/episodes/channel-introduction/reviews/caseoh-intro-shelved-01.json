@@ -1,0 +1,15 @@
+{
+  "kind": "review",
+  "id": "caseoh-intro-shelved-01",
+  "episode": "channel-introduction",
+  "version": "CaseOh hook camera comparison, final prototype checkpoint",
+  "priorReview": "caseoh-hook-camera-selection-01",
+  "notes": [
+    {
+      "origin": "user",
+      "time": "After the two-second hook review",
+      "feedback": "scratch this CaseOh animation",
+      "action": "Close the CaseOh prototype. Archive the artwork, renders, reviews and workflow. Start fresh in a new chat and find a streamer story in the supplied video, AwwdJAQ-FzI."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "grip": 23,
+  "strain": 43,
+  "drop": 76,
+  "shadow": 81,
+  "wrap": 110,
+  "returnToFloor": 139,
+  "retry": 162,
+  "rep": 196,
+  "setDown": 218,
+  "title": 228,
+  "titleLetters": [233, 237, 241, 245, 249],
+  "endLine": 254,
+  "endAccent": 269,
+  "fadeOut": 282
+}
